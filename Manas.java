@@ -1,3 +1,5 @@
+// Домашка
+
 public class Manas{
 	public static boolean isPalindrome(String word) {
         String reversed = new StringBuilder(word).reverse().toString();

@@ -1,23 +1,24 @@
-// Домашка 
-public class Salam{
-	static public void main(String arg[]){
-		String name = "salam aleykum";
-        char[] symbol = new char[name.length()];
+// Домашка
 
-        for (int i = 0; i < name.length(); i++) {
-            symbol[i] = name.charAt(i);
+public class Salam {
+    public static void main(String[] args) {
+
+        char[] chisla = {'1','2','3','4','5','6','7','8','9','0','1','3','5'};
+
+        if (chisla.length < 13) {
+            System.out.println(" Ошибка: минимум 13 цифр! ");
+          return;  
         }
 
-        for (int i = 0; i < name.length(); i++) {
-            if (symbol[i] >= 'a' && symbol[i] <= 'z') {
-                symbol[i] = (char) (symbol[i] - 32);
+        int sum = 0;
+        for (int i = 0; i < chisla.length; i++) {
+            if (!Character.isDigit(chisla[i])) {
+                System.out.println(" Ошибка:Недопустимый символ '" + chisla[i] + "'!");
+                return;
             }
+            sum += chisla[i] - '0';
         }
 
-        for (int i = 0; i < name.length(); i++) {
-            if (symbol[i] != ' ') {
-                System.out.print(symbol[i]);
-            }
-	    }
-	}
+        System.out.println("Сумма цифр: " + sum);
+    }
 }
