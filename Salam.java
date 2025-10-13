@@ -12,7 +12,7 @@ public class Salam {
 
         int summa = 0;
         for (int i = 0; i < chisla.length; i++) {
-            if (!Character.isDigit(chisla[i])) { // Маленькую подсказку с инета взял Агай))))
+            if (!Character.isDigit(chisla[i])) { 
                 System.out.println(" Ошибка:Недопустимый символ '" + chisla[i] + "'!");
                 return;
             }
